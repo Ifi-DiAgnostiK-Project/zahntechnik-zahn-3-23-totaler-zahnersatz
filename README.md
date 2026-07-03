@@ -42,7 +42,7 @@ Wir wünschen Ihnen viel Erfolg beim Beantworten der Fragen!
 <center>
 
 
-![Zahnersatz](assets/images/zahnimplantat.jpg "[_Quelle: Pixabay, muklinika_](https://pixabay.com/photos/dentistry-dentals-teeth-model-jaw-668214/)")<!-- style="width: 500px" -->
+![Zahnmedizinisches Gebissmodell mit Ober- und Unterkiefer sowie sichtbaren Zähnen.](assets/images/zahnimplantat.jpg "Zahnmedizinisches Modell eines Gebisses mit Kiefer und Zähnen. Bild von [muklinika via Pixabay](https://pixabay.com/photos/dentistry-dentals-teeth-model-jaw-668214/), Pixabay Content License, veröffentlicht am 11. März 2015.")<!-- style="width: 500px" -->
 
 </center>
 
@@ -123,7 +123,7 @@ Welche Funktion hat der Camper'sche Ebene bei der Herstellung einer Vollprothese
 </div>
 <div class="flex-child-0">
 
-![Fragezeichen](assets/images/question_maennl.jpg "_Quelle: Pixabay, Peggy+Marco_")<!-- style="max-width: 250px; width: 100%" -->
+![Rotes Fragezeichen auf weißem Hintergrund als Symbol für Fragen, Hilfe oder Unsicherheit.](assets/images/question_maennl.jpg "Rotes Fragezeichen als Symbol für Fragen und Hilfestellung. Bild von [Peggy_Marco via Pixabay](https://pixabay.com/photos/question-question-mark-help-2309042/), Pixabay Content License, veröffentlicht am 13. Mai 2017.")<!-- style="max-width: 250px; width: 100%" -->
 
 
 </div>
@@ -244,7 +244,7 @@ Welche Werte können aus einer Stützregistrierung ermittelt werden?
 </div>
 <div class="flex-child-0">
 
-![Fragezeichen](assets/images/fragezeichen.jpg "_Quelle: Pixabay, Peggy+Marco_")<!-- style="max-width: 200px; width: 100%" -->
+![Rotes Fragezeichen als Symbol für Fragen, Hilfe und Antworten.](assets/images/fragezeichen.jpg "Fragezeichen als Symbol für Fragen, Hilfe und Antworten. Bild von [geralt via Pixabay](https://pixabay.com/de/photos/frage-fragezeichen-hilfe-antwort-2309042/), Pixabay Content License.")<!-- style="max-width: 200px; width: 100%" -->
 
 </div>
 </section>
@@ -320,5 +320,5 @@ Ordnen Sie den Zahlen 1 - 6 im Bild den jeweils richtigen Fachbegriff zu.
 
 
 <center>
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
 </center>
